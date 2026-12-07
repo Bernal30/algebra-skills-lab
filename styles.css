@@ -53,7 +53,6 @@ body {
       var(--blue-500));
   color: var(--white);
   padding: 48px 0 70px;
-  border-radius: 0 0 36px 36px;
   position: relative;
   overflow: hidden;
 }
@@ -147,6 +146,10 @@ main {
   padding: 26px;
   box-shadow: var(--shadow);
   border: 1px solid var(--blue-100);
+}
+
+.card:first-child {
+  margin-top: 23px;
 }
 
 .card h2 {
