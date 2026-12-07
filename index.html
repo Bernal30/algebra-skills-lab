@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Cambia aquí el título de la pestaña -->
+  <title>Laboratorio de competencias Algebra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <!-- Cambia aquí el nombre del equipo -->
+      <p class="badge" id="team">Equipo: Nombre del equipo</p>
+      <!-- Título y subtítulo editables -->
+      <h1>Laboratorio de competencias Algebra</h1>
+      <p class="subtitle">Enfoque: álgebra lineal y matrices. Calcula operaciones con matrices reales o complejas y aprende cómo se resuelve cada una.</p>
+
+      <div class="hero-controls">
+        <div class="switch" role="group" aria-label="Tipo de números">
+          <button id="m-real" class="active" type="button">Reales ℝ</button>
+          <button id="m-complex" type="button">Complejos ℂ</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2><span class="step">1</span> Crear matrices</h2>
+      <p class="hint" id="hint-input"></p>
+      <div class="matrices" id="matrices"></div>
+    </section>
+
+    <section class="card">
+      <h2><span class="step">2</span> Operaciones</h2>
+      <div class="selectors">
+        <label>Matriz principal
+          <select id="main"><option>A</option><option>B</option><option>C</option></select>
+        </label>
+        <label>Segunda matriz <small>(suma, resta y producto)</small>
+          <select id="second"><option>A</option><option selected>B</option><option>C</option></select>
+        </label>
+        <label>Escalar k <small>(para k·matriz)</small>
+          <input id="scalar" type="text" value="2">
+        </label>
+      </div>
+      <div class="ops" id="ops"></div>
+    </section>
+
+    <section class="card" id="result-card">
+      <h2><span class="step">3</span> Resultado</h2>
+      <div id="msg" class="msg">Elige una operación para ver el resultado.</div>
+      <div id="result"></div>
+      <div id="explain" class="explain" hidden></div>
+    </section>
+  </main>
+
+  <footer class="foot">Laboratorio de competencias Algebra · Álgebra lineal y matrices</footer>
+  <script src="script.js"></script>
+</body>
+</html>
